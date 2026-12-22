@@ -41,8 +41,8 @@
     noCount++;
     no.style.setProperty('--s', Math.max(0.75, 1 - noCount * 0.06));   // shrinks, but stays easy to tap
     yes.style.setProperty('--s', Math.min(1.5, 1 + noCount * 0.07));
-    if (noCount >= 7) {              // 7th click: NO fades away
-      hint.textContent = 'Only one answer left… 💚';
+    if (noCount >= 9) {              // 7th click: NO fades away
+      hint.textContent = 'please say yes🥰🥰🥰🥰❤️❤️';
       no.classList.add('gone');
       setTimeout(() => { no.style.display = 'none'; }, 500);
       for (let i = 0; i < 5; i++) heart(party);
