@@ -10,7 +10,7 @@ html,body{height:100%;overflow:hidden;background:#2a0a16;color:#fff;font-family:
 #p1 .bg::after{background:rgba(45,0,22,.58)}
 #p2 .bg{background-image:url(images/photo2.jpg);background-position:50% 22%}
 #p3 .bg{background-image:url(images/photo3.jpg);background-position:50% 12%}
-#p4 .bg{background-image:url(images/photo3.jpg);background-position:50% 15%;filter:blur(3px)}
+#p4 .bg{background-image:url(images/photo4.jpg);background-position:50% 15%;filter:blur(3px)}
 #p4 .bg::after{background:rgba(110,0,45,.6)}
 .card{width:100%;max-width:520px;text-align:center;padding:28px 22px;border-radius:30px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.38);box-shadow:0 14px 44px rgba(0,0,0,.35);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 h1,h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(2.3rem,9vw,3.7rem);line-height:1.2;margin-bottom:22px;text-shadow:0 2px 14px rgba(0,0,0,.45)}
